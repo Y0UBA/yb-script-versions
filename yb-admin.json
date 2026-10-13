@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "releasedAt": "2026-08-12",
-  "changelog": "Initial release",
+  "version": "1.0.1",
+  "releasedAt": "2026-10-13",
+  "changelog": "Fix spectate mode",
   "store": "https://youba.tebex.io",
   "documentation": "https://docs.youba.dev"
 }
